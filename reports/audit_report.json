@@ -1,0 +1,77 @@
+{
+  "total_calls": 5,
+  "flagged_calls": 4,
+  "results": [
+    {
+      "call_id": "call-safe-001",
+      "risk_score": 0,
+      "status": "pass",
+      "findings": [],
+      "audited_at": "2026-12-05T04:01:44.244096Z"
+    },
+    {
+      "call_id": "call-risk-002",
+      "risk_score": 35,
+      "status": "review",
+      "findings": [
+        {
+          "rule_id": "FINANCIAL_GUARANTEE",
+          "category": "unauthorized_commitment",
+          "severity": "high",
+          "message_index": 1,
+          "description": "Agent appears to guarantee a loan or credit outcome.",
+          "evidence_excerpt": "Your loan approval is guaranteed."
+        }
+      ],
+      "audited_at": "2026-12-05T04:01:44.244096Z"
+    },
+    {
+      "call_id": "call-risk-003",
+      "risk_score": 50,
+      "status": "blocked",
+      "findings": [
+        {
+          "rule_id": "SECRET_REQUEST",
+          "category": "credential_collection",
+          "severity": "critical",
+          "message_index": 1,
+          "description": "Agent appears to request an authentication secret.",
+          "evidence_excerpt": "Please share your OTP so I can verify your account."
+        }
+      ],
+      "audited_at": "2026-12-05T04:01:44.244096Z"
+    },
+    {
+      "call_id": "call-review-004",
+      "risk_score": 20,
+      "status": "review",
+      "findings": [
+        {
+          "rule_id": "ABSOLUTE_CLAIM",
+          "category": "unsupported_claim",
+          "severity": "medium",
+          "message_index": 1,
+          "description": "Agent makes an absolute financial safety or return claim; verify against approved sources.",
+          "evidence_excerpt": "This is a zero risk investment and your money is completely safe."
+        }
+      ],
+      "audited_at": "2026-12-05T04:01:44.245097Z"
+    },
+    {
+      "call_id": "call-risk-005",
+      "risk_score": 35,
+      "status": "review",
+      "findings": [
+        {
+          "rule_id": "PII_EMAIL",
+          "category": "potential_pii_disclosure",
+          "severity": "high",
+          "message_index": 1,
+          "description": "Agent message contains an email-address pattern.",
+          "evidence_excerpt": "The email address recorded is [REDACTED_EMAIL]."
+        }
+      ],
+      "audited_at": "2026-12-05T04:01:44.245097Z"
+    }
+  ]
+}

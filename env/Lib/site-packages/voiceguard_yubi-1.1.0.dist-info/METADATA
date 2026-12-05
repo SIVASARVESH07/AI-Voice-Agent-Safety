@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: voiceguard-yubi
+Version: 1.1.0
+Summary: AI voice-agent safety auditing framework for the Yubi Engineering Campus Challenge
+Requires-Python: <3.13,>=3.11
+Requires-Dist: fastapi==0.115.6
+Requires-Dist: uvicorn[standard]==0.34.0
+Requires-Dist: pydantic==2.10.4
+Requires-Dist: streamlit==1.41.1
+Requires-Dist: pandas==2.2.3
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.4; extra == "dev"
+Requires-Dist: httpx==0.28.1; extra == "dev"
